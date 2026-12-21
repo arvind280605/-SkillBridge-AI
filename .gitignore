@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+approvals.json
+*.pdf
+.DS_Store

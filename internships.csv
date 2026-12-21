@@ -1,0 +1,161 @@
+company,role,domain,required_skills,location,stipend,duration,experience_level
+TechNova 1,Python Developer Intern,Software Development,"Python, OOP, Git, SQL",Coimbatore,5000,2 months,Beginner
+InnoTech 2,Java Developer Intern,Software Development,"Java, OOP, Spring Boot, SQL",Bangalore,8000,3 months,Intermediate
+CloudBase 3,C++ Developer Intern,Software Development,"C++, Data Structures, Algorithms",Chennai,10000,6 months,Beginner
+DataWorks 4,Backend Developer Intern,Software Development,"Python, REST API, SQL, Git",Hyderabad,12000,2 months,Intermediate
+NextGen Solutions 5,Full Stack Developer Intern,Software Development,"HTML, CSS, JavaScript, React, Node.js",Pune,15000,3 months,Beginner
+ByteCraft 6,Application Developer Intern,Software Development,"Java, Python, API Development",Remote,18000,6 months,Intermediate
+AI Solutions 7,Software Engineer Intern,Software Development,"Python, Java, Data Structures",Coimbatore,20000,2 months,Beginner
+DigitalSphere 8,Python Automation Intern,Software Development,"Python, Selenium, Git",Bangalore,5000,3 months,Intermediate
+CodeWave 9,Java Spring Boot Intern,Software Development,"Java, Spring Boot, Hibernate, MySQL",Chennai,8000,6 months,Beginner
+FutureTech 10,C# Developer Intern,Software Development,"C#, .NET, SQL Server",Hyderabad,10000,2 months,Intermediate
+TechNova 11,Python Developer Intern,Software Development,"Python, OOP, Git, SQL",Pune,12000,3 months,Beginner
+InnoTech 12,Java Developer Intern,Software Development,"Java, OOP, Spring Boot, SQL",Remote,15000,6 months,Intermediate
+CloudBase 13,C++ Developer Intern,Software Development,"C++, Data Structures, Algorithms",Coimbatore,18000,2 months,Beginner
+DataWorks 14,Backend Developer Intern,Software Development,"Python, REST API, SQL, Git",Bangalore,20000,3 months,Intermediate
+NextGen Solutions 15,Full Stack Developer Intern,Software Development,"HTML, CSS, JavaScript, React, Node.js",Chennai,5000,6 months,Beginner
+ByteCraft 16,Application Developer Intern,Software Development,"Java, Python, API Development",Hyderabad,8000,2 months,Intermediate
+AI Solutions 17,Software Engineer Intern,Software Development,"Python, Java, Data Structures",Pune,10000,3 months,Beginner
+DigitalSphere 18,Python Automation Intern,Software Development,"Python, Selenium, Git",Remote,12000,6 months,Intermediate
+CodeWave 19,Java Spring Boot Intern,Software Development,"Java, Spring Boot, Hibernate, MySQL",Coimbatore,15000,2 months,Beginner
+FutureTech 20,C# Developer Intern,Software Development,"C#, .NET, SQL Server",Bangalore,18000,3 months,Intermediate
+InnoTech 1,Data Analyst Intern,Data Analytics,"Python, SQL, Excel, Power BI",Bangalore,8000,2 months,Beginner
+CloudBase 2,Business Analyst Intern,Data Analytics,"Excel, SQL, Power BI, Statistics",Chennai,10000,3 months,Intermediate
+DataWorks 3,BI Developer Intern,Data Analytics,"Power BI, DAX, SQL, Excel",Hyderabad,12000,6 months,Beginner
+NextGen Solutions 4,Reporting Analyst Intern,Data Analytics,"Excel, SQL, Tableau",Pune,15000,2 months,Intermediate
+ByteCraft 5,Junior Data Analyst Intern,Data Analytics,"Python, Pandas, SQL",Remote,18000,3 months,Beginner
+AI Solutions 6,Tableau Analyst Intern,Data Analytics,"Tableau, SQL, Excel",Coimbatore,20000,6 months,Intermediate
+DigitalSphere 7,MIS Analyst Intern,Data Analytics,"Excel, Power BI, SQL",Bangalore,5000,2 months,Beginner
+CodeWave 8,Data Visualization Intern,Data Analytics,"Power BI, Tableau, Python",Chennai,8000,3 months,Intermediate
+FutureTech 9,Business Intelligence Intern,Data Analytics,"SQL, Power BI, DAX",Hyderabad,10000,6 months,Beginner
+TechNova 10,Operations Analyst Intern,Data Analytics,"Excel, Python, Statistics",Pune,12000,2 months,Intermediate
+InnoTech 11,Data Analyst Intern,Data Analytics,"Python, SQL, Excel, Power BI",Remote,15000,3 months,Beginner
+CloudBase 12,Business Analyst Intern,Data Analytics,"Excel, SQL, Power BI, Statistics",Coimbatore,18000,6 months,Intermediate
+DataWorks 13,BI Developer Intern,Data Analytics,"Power BI, DAX, SQL, Excel",Bangalore,20000,2 months,Beginner
+NextGen Solutions 14,Reporting Analyst Intern,Data Analytics,"Excel, SQL, Tableau",Chennai,5000,3 months,Intermediate
+ByteCraft 15,Junior Data Analyst Intern,Data Analytics,"Python, Pandas, SQL",Hyderabad,8000,6 months,Beginner
+AI Solutions 16,Tableau Analyst Intern,Data Analytics,"Tableau, SQL, Excel",Pune,10000,2 months,Intermediate
+DigitalSphere 17,MIS Analyst Intern,Data Analytics,"Excel, Power BI, SQL",Remote,12000,3 months,Beginner
+CodeWave 18,Data Visualization Intern,Data Analytics,"Power BI, Tableau, Python",Coimbatore,15000,6 months,Intermediate
+FutureTech 19,Business Intelligence Intern,Data Analytics,"SQL, Power BI, DAX",Bangalore,18000,2 months,Beginner
+TechNova 20,Operations Analyst Intern,Data Analytics,"Excel, Python, Statistics",Chennai,20000,3 months,Intermediate
+CloudBase 1,Data Science Intern,Data Science,"Python, Pandas, NumPy, Statistics",Chennai,10000,2 months,Beginner
+DataWorks 2,Statistical Analyst Intern,Data Science,"Python, Statistics, R",Hyderabad,12000,3 months,Intermediate
+NextGen Solutions 3,Predictive Analytics Intern,Data Science,"Python, Scikit-learn, Statistics",Pune,15000,6 months,Beginner
+ByteCraft 4,Data Research Intern,Data Science,"Python, SQL, Data Analysis",Remote,18000,2 months,Intermediate
+AI Solutions 5,Junior Data Scientist Intern,Data Science,"Python, Pandas, Machine Learning",Coimbatore,20000,3 months,Beginner
+DigitalSphere 6,Quantitative Analyst Intern,Data Science,"Python, Statistics, NumPy",Bangalore,5000,6 months,Intermediate
+CodeWave 7,Data Modeling Intern,Data Science,"Python, Scikit-learn, SQL",Chennai,8000,2 months,Beginner
+FutureTech 8,Research Analyst Intern,Data Science,"Python, R, Statistics",Hyderabad,10000,3 months,Intermediate
+TechNova 9,Analytics Engineer Intern,Data Science,"Python, SQL, Pandas",Pune,12000,6 months,Beginner
+InnoTech 10,Forecasting Intern,Data Science,"Python, Time Series, Statistics",Remote,15000,2 months,Intermediate
+CloudBase 11,Data Science Intern,Data Science,"Python, Pandas, NumPy, Statistics",Coimbatore,18000,3 months,Beginner
+DataWorks 12,Statistical Analyst Intern,Data Science,"Python, Statistics, R",Bangalore,20000,6 months,Intermediate
+NextGen Solutions 13,Predictive Analytics Intern,Data Science,"Python, Scikit-learn, Statistics",Chennai,5000,2 months,Beginner
+ByteCraft 14,Data Research Intern,Data Science,"Python, SQL, Data Analysis",Hyderabad,8000,3 months,Intermediate
+AI Solutions 15,Junior Data Scientist Intern,Data Science,"Python, Pandas, Machine Learning",Pune,10000,6 months,Beginner
+DigitalSphere 16,Quantitative Analyst Intern,Data Science,"Python, Statistics, NumPy",Remote,12000,2 months,Intermediate
+CodeWave 17,Data Modeling Intern,Data Science,"Python, Scikit-learn, SQL",Coimbatore,15000,3 months,Beginner
+FutureTech 18,Research Analyst Intern,Data Science,"Python, R, Statistics",Bangalore,18000,6 months,Intermediate
+TechNova 19,Analytics Engineer Intern,Data Science,"Python, SQL, Pandas",Chennai,20000,2 months,Beginner
+InnoTech 20,Forecasting Intern,Data Science,"Python, Time Series, Statistics",Hyderabad,5000,3 months,Intermediate
+DataWorks 1,Machine Learning Intern,AI and Machine Learning,"Python, Machine Learning, Scikit-learn",Hyderabad,12000,2 months,Beginner
+NextGen Solutions 2,Deep Learning Intern,AI and Machine Learning,"Python, TensorFlow, Deep Learning",Pune,15000,3 months,Intermediate
+ByteCraft 3,NLP Intern,AI and Machine Learning,"Python, NLP, Transformers",Remote,18000,6 months,Beginner
+AI Solutions 4,Computer Vision Intern,AI and Machine Learning,"Python, OpenCV, Deep Learning",Coimbatore,20000,2 months,Intermediate
+DigitalSphere 5,Generative AI Intern,AI and Machine Learning,"Python, LLM, Prompt Engineering",Bangalore,5000,3 months,Beginner
+CodeWave 6,AI Research Intern,AI and Machine Learning,"Python, PyTorch, Machine Learning",Chennai,8000,6 months,Intermediate
+FutureTech 7,MLOps Intern,AI and Machine Learning,"Python, Docker, MLflow",Hyderabad,10000,2 months,Beginner
+TechNova 8,AI Application Developer Intern,AI and Machine Learning,"Python, API, LLM",Pune,12000,3 months,Intermediate
+InnoTech 9,Neural Network Intern,AI and Machine Learning,"Python, TensorFlow, PyTorch",Remote,15000,6 months,Beginner
+CloudBase 10,Chatbot Developer Intern,AI and Machine Learning,"Python, NLP, LangChain",Coimbatore,18000,2 months,Intermediate
+DataWorks 11,Machine Learning Intern,AI and Machine Learning,"Python, Machine Learning, Scikit-learn",Bangalore,20000,3 months,Beginner
+NextGen Solutions 12,Deep Learning Intern,AI and Machine Learning,"Python, TensorFlow, Deep Learning",Chennai,5000,6 months,Intermediate
+ByteCraft 13,NLP Intern,AI and Machine Learning,"Python, NLP, Transformers",Hyderabad,8000,2 months,Beginner
+AI Solutions 14,Computer Vision Intern,AI and Machine Learning,"Python, OpenCV, Deep Learning",Pune,10000,3 months,Intermediate
+DigitalSphere 15,Generative AI Intern,AI and Machine Learning,"Python, LLM, Prompt Engineering",Remote,12000,6 months,Beginner
+CodeWave 16,AI Research Intern,AI and Machine Learning,"Python, PyTorch, Machine Learning",Coimbatore,15000,2 months,Intermediate
+FutureTech 17,MLOps Intern,AI and Machine Learning,"Python, Docker, MLflow",Bangalore,18000,3 months,Beginner
+TechNova 18,AI Application Developer Intern,AI and Machine Learning,"Python, API, LLM",Chennai,20000,6 months,Intermediate
+InnoTech 19,Neural Network Intern,AI and Machine Learning,"Python, TensorFlow, PyTorch",Hyderabad,5000,2 months,Beginner
+CloudBase 20,Chatbot Developer Intern,AI and Machine Learning,"Python, NLP, LangChain",Pune,8000,3 months,Intermediate
+NextGen Solutions 1,AWS Cloud Intern,Cloud and DevOps,"AWS, Linux, Networking",Pune,15000,2 months,Beginner
+ByteCraft 2,Azure Cloud Intern,Cloud and DevOps,"Azure, PowerShell, Cloud Computing",Remote,18000,3 months,Intermediate
+AI Solutions 3,DevOps Intern,Cloud and DevOps,"Linux, Docker, Git, CI/CD",Coimbatore,20000,6 months,Beginner
+DigitalSphere 4,Cloud Engineer Intern,Cloud and DevOps,"AWS, Docker, Python",Bangalore,5000,2 months,Intermediate
+CodeWave 5,Kubernetes Intern,Cloud and DevOps,"Kubernetes, Docker, Linux",Chennai,8000,3 months,Beginner
+FutureTech 6,Site Reliability Intern,Cloud and DevOps,"Linux, Python, Monitoring",Hyderabad,10000,6 months,Intermediate
+TechNova 7,GCP Cloud Intern,Cloud and DevOps,"GCP, Python, Cloud Computing",Pune,12000,2 months,Beginner
+InnoTech 8,Infrastructure Intern,Cloud and DevOps,"Linux, Networking, Shell Scripting",Remote,15000,3 months,Intermediate
+CloudBase 9,Automation Engineer Intern,Cloud and DevOps,"Python, Ansible, Linux",Coimbatore,18000,6 months,Beginner
+DataWorks 10,Cloud Security Intern,Cloud and DevOps,"AWS, IAM, Networking",Bangalore,20000,2 months,Intermediate
+NextGen Solutions 11,AWS Cloud Intern,Cloud and DevOps,"AWS, Linux, Networking",Chennai,5000,3 months,Beginner
+ByteCraft 12,Azure Cloud Intern,Cloud and DevOps,"Azure, PowerShell, Cloud Computing",Hyderabad,8000,6 months,Intermediate
+AI Solutions 13,DevOps Intern,Cloud and DevOps,"Linux, Docker, Git, CI/CD",Pune,10000,2 months,Beginner
+DigitalSphere 14,Cloud Engineer Intern,Cloud and DevOps,"AWS, Docker, Python",Remote,12000,3 months,Intermediate
+CodeWave 15,Kubernetes Intern,Cloud and DevOps,"Kubernetes, Docker, Linux",Coimbatore,15000,6 months,Beginner
+FutureTech 16,Site Reliability Intern,Cloud and DevOps,"Linux, Python, Monitoring",Bangalore,18000,2 months,Intermediate
+TechNova 17,GCP Cloud Intern,Cloud and DevOps,"GCP, Python, Cloud Computing",Chennai,20000,3 months,Beginner
+InnoTech 18,Infrastructure Intern,Cloud and DevOps,"Linux, Networking, Shell Scripting",Hyderabad,5000,6 months,Intermediate
+CloudBase 19,Automation Engineer Intern,Cloud and DevOps,"Python, Ansible, Linux",Pune,8000,2 months,Beginner
+DataWorks 20,Cloud Security Intern,Cloud and DevOps,"AWS, IAM, Networking",Remote,10000,3 months,Intermediate
+ByteCraft 1,Cybersecurity Intern,Cybersecurity,"Networking, Linux, Security Basics",Remote,18000,2 months,Beginner
+AI Solutions 2,Security Analyst Intern,Cybersecurity,"SIEM, Networking, Linux",Coimbatore,20000,3 months,Intermediate
+DigitalSphere 3,Penetration Testing Intern,Cybersecurity,"Kali Linux, Python, Networking",Bangalore,5000,6 months,Beginner
+CodeWave 4,SOC Analyst Intern,Cybersecurity,"SIEM, Log Analysis, Networking",Chennai,8000,2 months,Intermediate
+FutureTech 5,Information Security Intern,Cybersecurity,"Security Basics, Linux, SQL",Hyderabad,10000,3 months,Beginner
+TechNova 6,Ethical Hacking Intern,Cybersecurity,"Python, Kali Linux, Networking",Pune,12000,6 months,Intermediate
+InnoTech 7,Network Security Intern,Cybersecurity,"Networking, Firewalls, Linux",Remote,15000,2 months,Beginner
+CloudBase 8,Application Security Intern,Cybersecurity,"OWASP, Python, Web Security",Coimbatore,18000,3 months,Intermediate
+DataWorks 9,Digital Forensics Intern,Cybersecurity,"Linux, Digital Forensics, Networking",Bangalore,20000,6 months,Beginner
+NextGen Solutions 10,Vulnerability Analyst Intern,Cybersecurity,"Security Testing, Networking, Linux",Chennai,5000,2 months,Intermediate
+ByteCraft 11,Cybersecurity Intern,Cybersecurity,"Networking, Linux, Security Basics",Hyderabad,8000,3 months,Beginner
+AI Solutions 12,Security Analyst Intern,Cybersecurity,"SIEM, Networking, Linux",Pune,10000,6 months,Intermediate
+DigitalSphere 13,Penetration Testing Intern,Cybersecurity,"Kali Linux, Python, Networking",Remote,12000,2 months,Beginner
+CodeWave 14,SOC Analyst Intern,Cybersecurity,"SIEM, Log Analysis, Networking",Coimbatore,15000,3 months,Intermediate
+FutureTech 15,Information Security Intern,Cybersecurity,"Security Basics, Linux, SQL",Bangalore,18000,6 months,Beginner
+TechNova 16,Ethical Hacking Intern,Cybersecurity,"Python, Kali Linux, Networking",Chennai,20000,2 months,Intermediate
+InnoTech 17,Network Security Intern,Cybersecurity,"Networking, Firewalls, Linux",Hyderabad,5000,3 months,Beginner
+CloudBase 18,Application Security Intern,Cybersecurity,"OWASP, Python, Web Security",Pune,8000,6 months,Intermediate
+DataWorks 19,Digital Forensics Intern,Cybersecurity,"Linux, Digital Forensics, Networking",Remote,10000,2 months,Beginner
+NextGen Solutions 20,Vulnerability Analyst Intern,Cybersecurity,"Security Testing, Networking, Linux",Coimbatore,12000,3 months,Intermediate
+AI Solutions 1,Frontend Developer Intern,Web and Mobile Development,"HTML, CSS, JavaScript, React",Coimbatore,20000,2 months,Beginner
+DigitalSphere 2,Backend Web Intern,Web and Mobile Development,"Node.js, Express, MongoDB",Bangalore,5000,3 months,Intermediate
+CodeWave 3,React Developer Intern,Web and Mobile Development,"React, JavaScript, HTML, CSS",Chennai,8000,6 months,Beginner
+FutureTech 4,Angular Developer Intern,Web and Mobile Development,"Angular, TypeScript, JavaScript",Hyderabad,10000,2 months,Intermediate
+TechNova 5,Mobile App Developer Intern,Web and Mobile Development,"Flutter, Dart, Firebase",Pune,12000,3 months,Beginner
+InnoTech 6,Android Developer Intern,Web and Mobile Development,"Java, Kotlin, Android",Remote,15000,6 months,Intermediate
+CloudBase 7,iOS Developer Intern,Web and Mobile Development,"Swift, iOS, Xcode",Coimbatore,18000,2 months,Beginner
+DataWorks 8,UI Developer Intern,Web and Mobile Development,"HTML, CSS, JavaScript",Bangalore,20000,3 months,Intermediate
+NextGen Solutions 9,PHP Developer Intern,Web and Mobile Development,"PHP, MySQL, HTML, CSS",Chennai,5000,6 months,Beginner
+ByteCraft 10,Web Application Intern,Web and Mobile Development,"JavaScript, React, REST API",Hyderabad,8000,2 months,Intermediate
+AI Solutions 11,Frontend Developer Intern,Web and Mobile Development,"HTML, CSS, JavaScript, React",Pune,10000,3 months,Beginner
+DigitalSphere 12,Backend Web Intern,Web and Mobile Development,"Node.js, Express, MongoDB",Remote,12000,6 months,Intermediate
+CodeWave 13,React Developer Intern,Web and Mobile Development,"React, JavaScript, HTML, CSS",Coimbatore,15000,2 months,Beginner
+FutureTech 14,Angular Developer Intern,Web and Mobile Development,"Angular, TypeScript, JavaScript",Bangalore,18000,3 months,Intermediate
+TechNova 15,Mobile App Developer Intern,Web and Mobile Development,"Flutter, Dart, Firebase",Chennai,20000,6 months,Beginner
+InnoTech 16,Android Developer Intern,Web and Mobile Development,"Java, Kotlin, Android",Hyderabad,5000,2 months,Intermediate
+CloudBase 17,iOS Developer Intern,Web and Mobile Development,"Swift, iOS, Xcode",Pune,8000,3 months,Beginner
+DataWorks 18,UI Developer Intern,Web and Mobile Development,"HTML, CSS, JavaScript",Remote,10000,6 months,Intermediate
+NextGen Solutions 19,PHP Developer Intern,Web and Mobile Development,"PHP, MySQL, HTML, CSS",Coimbatore,12000,2 months,Beginner
+ByteCraft 20,Web Application Intern,Web and Mobile Development,"JavaScript, React, REST API",Bangalore,15000,3 months,Intermediate
+DigitalSphere 1,Database Developer Intern,Database and Data Engineering,"SQL, MySQL, Database Design",Bangalore,5000,2 months,Beginner
+CodeWave 2,Data Engineer Intern,Database and Data Engineering,"Python, SQL, ETL, Spark",Chennai,8000,3 months,Intermediate
+FutureTech 3,ETL Developer Intern,Database and Data Engineering,"Python, SQL, ETL",Hyderabad,10000,6 months,Beginner
+TechNova 4,Big Data Intern,Database and Data Engineering,"Python, Hadoop, Spark",Pune,12000,2 months,Intermediate
+InnoTech 5,Database Administrator Intern,Database and Data Engineering,"MySQL, PostgreSQL, SQL",Remote,15000,3 months,Beginner
+CloudBase 6,MongoDB Developer Intern,Database and Data Engineering,"MongoDB, Python, Database Design",Coimbatore,18000,6 months,Intermediate
+DataWorks 7,Data Pipeline Intern,Database and Data Engineering,"Python, Airflow, SQL",Bangalore,20000,2 months,Beginner
+NextGen Solutions 8,PostgreSQL Intern,Database and Data Engineering,"PostgreSQL, SQL, Database Design",Chennai,5000,3 months,Intermediate
+ByteCraft 9,Data Warehouse Intern,Database and Data Engineering,"SQL, ETL, Data Warehousing",Hyderabad,8000,6 months,Beginner
+AI Solutions 10,Big Data Analytics Intern,Database and Data Engineering,"Spark, Python, Hadoop",Pune,10000,2 months,Intermediate
+DigitalSphere 11,Database Developer Intern,Database and Data Engineering,"SQL, MySQL, Database Design",Remote,12000,3 months,Beginner
+CodeWave 12,Data Engineer Intern,Database and Data Engineering,"Python, SQL, ETL, Spark",Coimbatore,15000,6 months,Intermediate
+FutureTech 13,ETL Developer Intern,Database and Data Engineering,"Python, SQL, ETL",Bangalore,18000,2 months,Beginner
+TechNova 14,Big Data Intern,Database and Data Engineering,"Python, Hadoop, Spark",Chennai,20000,3 months,Intermediate
+InnoTech 15,Database Administrator Intern,Database and Data Engineering,"MySQL, PostgreSQL, SQL",Hyderabad,5000,6 months,Beginner
+CloudBase 16,MongoDB Developer Intern,Database and Data Engineering,"MongoDB, Python, Database Design",Pune,8000,2 months,Intermediate
+DataWorks 17,Data Pipeline Intern,Database and Data Engineering,"Python, Airflow, SQL",Remote,10000,3 months,Beginner
+NextGen Solutions 18,PostgreSQL Intern,Database and Data Engineering,"PostgreSQL, SQL, Database Design",Coimbatore,12000,6 months,Intermediate
+ByteCraft 19,Data Warehouse Intern,Database and Data Engineering,"SQL, ETL, Data Warehousing",Bangalore,15000,2 months,Beginner
+AI Solutions 20,Big Data Analytics Intern,Database and Data Engineering,"Spark, Python, Hadoop",Chennai,18000,3 months,Intermediate
